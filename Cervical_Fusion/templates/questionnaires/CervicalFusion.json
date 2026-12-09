@@ -76,60 +76,112 @@
                     }
                   ]
               },
-              {
-                  "type": "choice",
-                  "extension": [
-                      {
-                          "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl",
-                          "valueCodeableConcept": {
-                              "coding": [
-                                  {
-                                      "system": "http://hl7.org/fhir/questionnaire-item-control",
-                                      "code": "check-box",
-                                      "display": "Check-box"
-                                  }
-                              ]
-                          }
-                      },
-                      {
-                        "url": "http://hl7.org/fhir/StructureDefinition/cqf-expression",
-                        "valueExpression": {
-                          "language": "text/cql",
-                          "expression": "RequestedProcedure"
-                        }
-                      }
-                  ],
-                  "linkId": "1.3",
-                  "text": "Procedure being requested",
-                  "required": true,
-                  "repeats": true,
-                  "answerOption": [
-                      {
-                          "valueCoding": {
-                              "system": "https://hcpcs.codes/",
-                              "code": "22551",
-                              "display": "Fusion of spine bones with removal of disc at upper spinal column, anterior approach, complex, initial."
-                          }
-                      },
-                      {
-                          "valueCoding": {
-                              "system": "https://hcpcs.codes/",
-                              "code": "22552",
-                              "display": "Fusion of spine bones with removal of disc in upper spinal column below second vertebra of neck, anterior approach, each additional interspace."
-                          }
-                      },
-                      {
-                          "valueCoding": {
-                              "display": "Fusion of spine bones with removal of disc in upper spinal column below second vertebra of neck, anterior approach, each additional interspace."
-                          }
-                      },
-                      {
-                          "valueCoding": {
-                              "display": "Fusion of spine bones with removal of disc in upper spinal column below second vertebra of neck, anterior approach, each additional interspace."
-                          }
-                      }
-                  ]
-              },
+                            {
+                                    "linkId": "1.3",
+                                    "text": "Procedure being requested",
+                                    "type": "group",
+                                    "item": [
+                                        {
+                                            "linkId": "1.3.instructions",
+                                            "text": "Enter the initial disc interspace being removed and fused. For every additional interspace, add a separate additional-level entry and identify the supporting documentation.",
+                                            "type": "display"
+                                        },
+                                        {
+                                            "linkId": "1.3.initial",
+                                            "text": "Initial level",
+                                            "type": "group",
+                                            "required": true,
+                                            "item": [
+                                                {
+                                                    "linkId": "1.3.initial.code",
+                                                    "text": "Procedure code",
+                                                    "type": "choice",
+                                                    "required": true,
+                                                    "readOnly": true,
+                                                    "answerOption": [
+                                                        {
+                                                            "valueCoding": {
+                                                                "system": "http://www.ama-assn.org/go/cpt",
+                                                                "code": "22551",
+                                                                "display": "22551 — Initial interspace"
+                                                            },
+                                                            "initialSelected": true
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "linkId": "1.3.initial.interspace",
+                                                    "text": "Initial interspace being removed and fused (for example, C5-C6)",
+                                                    "type": "string",
+                                                    "required": true
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "linkId": "1.3.has-additional",
+                                            "text": "Are additional interspaces being removed and fused?",
+                                            "type": "boolean",
+                                            "required": true
+                                        },
+                                        {
+                                            "linkId": "1.3.additional",
+                                            "text": "Additional level — add one entry per additional interspace",
+                                            "type": "group",
+                                            "required": true,
+                                            "repeats": true,
+                                            "enableWhen": [
+                                                {
+                                                    "question": "1.3.has-additional",
+                                                    "operator": "=",
+                                                    "answerBoolean": true
+                                                }
+                                            ],
+                                            "item": [
+                                                {
+                                                    "linkId": "1.3.additional.code",
+                                                    "text": "Procedure code",
+                                                    "type": "choice",
+                                                    "required": true,
+                                                    "readOnly": true,
+                                                    "answerOption": [
+                                                        {
+                                                            "valueCoding": {
+                                                                "system": "http://www.ama-assn.org/go/cpt",
+                                                                "code": "22552",
+                                                                "display": "22552 — Additional interspace"
+                                                            },
+                                                            "initialSelected": true
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "linkId": "1.3.additional.interspace",
+                                                    "text": "Additional interspace being removed and fused (for example, C6-C7)",
+                                                    "type": "string",
+                                                    "required": true
+                                                },
+                                                {
+                                                    "linkId": "1.3.additional.evidence",
+                                                    "text": "Clinical evidence supporting this additional interspace",
+                                                    "type": "text",
+                                                    "required": true
+                                                },
+                                                {
+                                                    "linkId": "1.3.additional.document",
+                                                    "text": "Supporting document name or identifier",
+                                                    "type": "string",
+                                                    "required": true
+                                                },
+                                                {
+                                                    "linkId": "1.3.additional.document-location",
+                                                    "text": "Location of supporting evidence within the document (page, section, or other locator)",
+                                                    "type": "string",
+                                                    "required": true
+                                                }
+                                            ]
+                                        }
+                                    ]
+                            },
               {
                   "type": "choice",
                   "extension": [
