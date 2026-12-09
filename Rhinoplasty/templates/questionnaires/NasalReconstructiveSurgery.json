@@ -784,7 +784,7 @@
             },
             {
               "valueCoding": {
-                "display": "NA - LCD Does not require"
+                "display": "N/A - Not required by LCD"
               }
             }
           ],
@@ -1436,7 +1436,7 @@
             },
             {
               "valueCoding": {
-                "display": "N/A - LCD does not require"
+                "display": "N/A - Not required by LCD"
               }
             }
           ]
@@ -1564,7 +1564,7 @@
             },
             {
               "valueCoding": {
-                "display": "N/A - LCD does not require"
+                "display": "N/A - Not required by LCD"
               }
             }
           ],
@@ -1613,7 +1613,7 @@
             },
             {
               "valueCoding": {
-                "display": "N/A - LCD does not require"
+                "display": "N/A - Not required by LCD"
               }
             }
           ],
