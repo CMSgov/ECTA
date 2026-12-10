@@ -3,6 +3,13 @@
   "id": "questionnaire-cervicalfusion-CervicalFusion",
   "extension": [
       {
+          "url": "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+          "valueCoding": {
+              "system": "http://hl7.org/fhir/version-algorithm",
+              "code": "semver"
+          }
+      },
+      {
           "url": "http://hl7.org/fhir/StructureDefinition/cqf-library",
           "valueCanonical": "<FHIR-server>/Library/library-cervicalfusion-CervicalFusion"
       }
@@ -17,6 +24,7 @@
   "name": "CervicalFusion",
   "title": "Cervical Disc removal with Fusion",
   "status": "draft",
+  "subjectType": ["Patient"],
   "date": "2025-04-08",
   "publisher": "CMS",
   "item": [
