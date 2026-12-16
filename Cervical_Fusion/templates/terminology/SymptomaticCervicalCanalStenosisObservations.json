@@ -163,20 +163,23 @@
                         "display": "Other infective spondylopathies, occipito-atlanto-axial region"
                     },
                     {
-                        "code": "Ossification of the posterior longitudinal ligament",
-                        "display": "Ossification of the posterior longitudinal ligament"
-                    },
-                    {
                         "code": "Spinal instabilities, cervical region",
                         "display": "Spinal instabilities, cervical region"
                     },
                     {
                         "code": "M53.2X3",
                         "display": "Spinal instabilities, cervicothoracic region"
+                    }
+                ]
+            },
+            {
+                "system": "http://snomed.info/sct",
+                "concept": [
+                    {
+                        "code": "90448008"
                     },
                     {
-                        "code": "Cord compression with or without increased cord signal",
-                        "display": "Cord compression with or without increased cord signal"
+                        "code": "71286001"
                     }
                 ]
             }
