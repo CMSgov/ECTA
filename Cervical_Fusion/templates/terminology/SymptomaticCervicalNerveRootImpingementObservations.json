@@ -22,18 +22,6 @@
             {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "concept": [
-                    {
-                        "code": "Evidence of central stenosis at the level corresponding with clinical myotome signs and symptoms and substantiates the condition/diagnosis for the procedure being requested.",
-                        "display": "Evidence of central stenosis at the level corresponding with clinical myotome signs and symptoms and substantiates the condition/diagnosis for the procedure being requested."
-                    },
-                    {
-                        "code": "Evidence of lateral recess stenosis at the level corresponding with clinical myotome signs and symptoms and substantiates the condition/diagnosis for the procedure is being requested.",
-                        "display": "Evidence of lateral recess stenosis at the level corresponding with clinical myotome signs and symptoms and substantiates the condition/diagnosis for the procedure is being requested."
-                    },
-                    {
-                        "code": "Evidence of foraminal stenosis at the level corresponding with clinical myotome signs and symptoms and substantiates the condition/diagnosis for the procedure is being requested.",
-                        "display": "Evidence of foraminal stenosis at the level corresponding with clinical myotome signs and symptoms and substantiates the condition/diagnosis for the procedure is being requested."
-                    },
 					{
                         "code": "M48.01",
                         "display": "Spinal stenosis, occipito-atlanto-axial region"

@@ -32,14 +32,6 @@
                         "display": "Radiculopathy"
                     }
                 ]
-            },
-            {
-                "concept": [
-                    {
-                        "code": "Loss of bowel or bladder control due to cervical spinal cord compression",
-                        "display": "Loss of bowel or bladder control due to cervical spinal cord compression"
-                    }
-                ]
             }
         ]
     }

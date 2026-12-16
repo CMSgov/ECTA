@@ -28,18 +28,6 @@
                         "display": "Spinal instability that places spinal cord at risk."
                     }
                 ]
-            },
-            {
-                "concept": [
-                    {
-                        "code": "Acute injury that places beneficiary at risk for permanent damage.",
-                        "display": "Acute injury that places beneficiary at risk for permanent damage."
-                    },
-                    {
-                        "code": "Rapid worsening of symptoms specific to compression of nerve and/or spinal cord.",
-                        "display": "Rapid worsening of symptoms specific to compression of nerve and/or spinal cord."
-                    }
-                ]
             }
         ]
     }
