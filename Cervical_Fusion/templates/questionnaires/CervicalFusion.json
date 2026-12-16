@@ -6889,7 +6889,7 @@
                           "valueCoding": {
                               "system": "http://snomed.info/sct",
                               "code": "373873005",
-                              "display": "Medicinal product"
+                              "display": "Pharmaceutical / biologic product"
                           }
                       },
                       {
@@ -6959,7 +6959,7 @@
                           "answerCoding": {
                               "system": "http://snomed.info/sct",
                               "code": "373873005",
-                              "display": "Medicinal product"
+                              "display": "Pharmaceutical / biologic product"
                           }
                       }
                   ],
@@ -6998,7 +6998,7 @@
                           "valueCoding": {
                               "system": "http://snomed.info/sct",
                               "code": "404642006",
-                              "display": "Opioid"
+                              "display": "Opioid receptor agonist"
                           }
                       },
                       {

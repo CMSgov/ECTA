@@ -21,7 +21,6 @@
         "include": [
             {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                "version": "2022-09",
                 "concept": [
                     {
                         "code": "M53.2",
