@@ -111,7 +111,7 @@
                                                             "valueCoding": {
                                                                 "system": "http://www.ama-assn.org/go/cpt",
                                                                 "code": "22551",
-                                                                "display": "22551 — Initial interspace"
+                                                                "display": "Fusion of upper spine bone with removal of disc and release of spinal cord or nerve, 1 disc"
                                                             },
                                                             "initialSelected": true
                                                         }
@@ -156,7 +156,7 @@
                                                             "valueCoding": {
                                                                 "system": "http://www.ama-assn.org/go/cpt",
                                                                 "code": "22552",
-                                                                "display": "22552 — Additional interspace"
+                                                                "display": "Fusion of upper spine bone with removal of disc and release of spinal cord or nerve, each additional disc"
                                                             },
                                                             "initialSelected": true
                                                         }
@@ -227,8 +227,6 @@
                       },
                       {
                           "valueCoding": {
-                              "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                              "code": "M53.2",
                               "display": "Spinal instability that places spinal cord at risk."
                           }
                       },
@@ -395,42 +393,42 @@
                           "valueCoding": {
                               "system": "http://hl7.org/fhir/sid/icd-10-cm",
                               "code": "M50.21",
-                              "display": "Other cervical disc displacement, unspecified cervical region"
-                          }
-                      },
-                      {
-                          "valueCoding": {
-                              "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                              "code": "M50.220",
                               "display": "Other cervical disc displacement, high cervical region"
                           }
                       },
                       {
                           "valueCoding": {
                               "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                              "code": "M50.221",
+                              "code": "M50.220",
                               "display": "Other cervical disc displacement, mid-cervical region, unspecified level"
                           }
                       },
                       {
                           "valueCoding": {
                               "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                              "code": "M50.222",
+                              "code": "M50.221",
                               "display": "Other cervical disc displacement at C4-C5 level"
                           }
                       },
                       {
                           "valueCoding": {
                               "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                              "code": "M50.223",
+                              "code": "M50.222",
                               "display": "Other cervical disc displacement at C5-C6 level"
                           }
                       },
                       {
                           "valueCoding": {
                               "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                              "code": "M50.23",
+                              "code": "M50.223",
                               "display": "Other cervical disc displacement at C6-C7 level"
+                          }
+                      },
+                      {
+                          "valueCoding": {
+                              "system": "http://hl7.org/fhir/sid/icd-10-cm",
+                              "code": "M50.23",
+                              "display": "Other cervical disc displacement, cervicothoracic region"
                           }
                       },
                       {
@@ -6445,7 +6443,7 @@
                           "valueCoding": {
                               "system": "http://snomed.info/sct",
                               "code": "36349006",
-                              "display": "Burning"
+                              "display": "Burning pain"
                           }
                       },
                       {
@@ -6478,14 +6476,14 @@
                           "valueCoding": {
                               "system": "http://snomed.info/sct",
                               "code": "274676007",
-                              "display": "Tingling"
+                              "display": "Tingling of skin"
                           }
                       },
                       {
                           "valueCoding": {
                               "system": "http://snomed.info/sct",
                               "code": "102603008",
-                              "display": "Numbness"
+                              "display": "Numbness of skin"
                           }
                       },
                       {
@@ -6891,28 +6889,28 @@
                           "valueCoding": {
                               "system": "http://snomed.info/sct",
                               "code": "373873005",
-                              "display": "Medications"
+                              "display": "Medicinal product"
                           }
                       },
                       {
                         "valueCoding": {
                             "system": "http://snomed.info/sct",
                             "code": "91251008",
-                            "display": "Physical Therapy"
+                            "display": "Physical therapy procedure"
                         }
                       },
                       {
                         "valueCoding": {
                             "system": "http://snomed.info/sct",
                             "code": "44275008",
-                            "display": "Spinal Manipulation"
+                            "display": "Manipulation of spine"
                         }
                       },
                       {
                         "valueCoding": {
                             "system": "http://snomed.info/sct",
                             "code": "228557008",
-                            "display": "Cognitive Behavioral Therapy (CBT)"
+                            "display": "Cognitive and behavioral therapy"
                         }
                       },
                       {
@@ -6961,7 +6959,7 @@
                           "answerCoding": {
                               "system": "http://snomed.info/sct",
                               "code": "373873005",
-                              "display": "Medications"
+                              "display": "Medicinal product"
                           }
                       }
                   ],
@@ -6972,35 +6970,35 @@
                           "valueCoding": {
                               "system": "http://snomed.info/sct",
                               "code": "373265006",
-                              "display": "Analgesics"
+                              "display": "Analgesic"
                           }
                       },
                       {
                           "valueCoding": {
                               "system": "http://snomed.info/sct",
                               "code": "387517004",
-                              "display": "Acetaminophen (Paracetamol)"
+                              "display": "Acetaminophen"
                           }
                       },
                       {
                           "valueCoding": {
                               "system": "http://snomed.info/sct",
                               "code": "372665008",
-                              "display": "NSAIDS (Non-Steroidal Anti-Inflammatory Drugs)"
+                              "display": "Non-steroidal anti-inflammatory agent"
                           }
                       },
                       {
                           "valueCoding": {
                               "system": "http://snomed.info/sct",
                               "code": "767560006",
-                              "display": "SNRIs (Serotonin and Norepinephrine Reuptake Inhibitors)"
+                              "display": "Norepinephrine reuptake inhibitor and serotonin reuptake inhibitor"
                           }
                       },
                       {
                           "valueCoding": {
                               "system": "http://snomed.info/sct",
                               "code": "404642006",
-                              "display": "Opioids (including Tramadol)"
+                              "display": "Opioid"
                           }
                       },
                       {
