@@ -21,15 +21,42 @@
         "include": [
             {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                "version": "2022-09",
                 "concept": [
                     {
-                        "code": "M50.0",
-                        "display": "Myelopathy"
+                        "code": "M50.01"
                     },
                     {
-                        "code": "M54.0",
-                        "display": "Radiculopathy"
+                        "code": "M50.021"
+                    },
+                    {
+                        "code": "M50.022"
+                    },
+                    {
+                        "code": "M50.023"
+                    },
+                    {
+                        "code": "M50.03"
+                    },
+                    {
+                        "code": "M50.10"
+                    },
+                    {
+                        "code": "M50.11"
+                    },
+                    {
+                        "code": "M50.120"
+                    },
+                    {
+                        "code": "M50.121"
+                    },
+                    {
+                        "code": "M50.122"
+                    },
+                    {
+                        "code": "M50.123"
+                    },
+                    {
+                        "code": "M50.13"
                     }
                 ]
             }

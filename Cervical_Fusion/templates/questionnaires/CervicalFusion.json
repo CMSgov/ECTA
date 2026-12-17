@@ -718,15 +718,11 @@
                       },
                       {
                           "valueCoding": {
-                              "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                              "code": "M50.0",
                               "display": "Concomitant myelopathy or myeloradiculopathy"
                           }
                       },
                       {
                           "valueCoding": {
-                              "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                              "code": "M54.0",
                               "display": "Isolated radiculopathy"
                           }
                       },
@@ -760,8 +756,6 @@
                           "question": "2.1.a.1",
                           "operator": "=",
                           "answerCoding": {
-                              "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                              "code": "M50.0",
                               "display": "Concomitant myelopathy or myeloradiculopathy"
                           }
                       }
@@ -804,8 +798,6 @@
                           "question": "2.1.a.1",
                           "operator": "=",
                           "answerCoding": {
-                              "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                              "code": "M54.0",
                               "display": "Isolated radiculopathy"
                           }
                       }
@@ -1208,7 +1200,7 @@
                         "url": "http://hl7.org/fhir/StructureDefinition/cqf-expression",
                         "valueExpression": {
                           "language": "text/cql",
-                          "expression": "ConservativeTherapyExceptionConditionCode"
+                          "expression": "NerveRootImpingementExceptionAnswer"
                         }
                       }
                   ],
@@ -1236,15 +1228,11 @@
                       },
                       {
                           "valueCoding": {
-                              "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                              "code": "M50.0",
                               "display": "Myelopathy"
                           }
                       },
                       {
                           "valueCoding": {
-                              "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                              "code": "M54.0",
                               "display": "Radiculopathy"
                           }
                       },
@@ -1278,8 +1266,6 @@
                           "question": "2.1.b.1",
                           "operator": "=",
                           "answerCoding": {
-                              "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                              "code": "M50.0",
                               "display": "Myelopathy"
                           }
                       }
@@ -1322,8 +1308,6 @@
                           "question": "2.1.b.1",
                           "operator": "=",
                           "answerCoding": {
-                              "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                              "code": "M54.0",
                               "display": "Radiculopathy"
                           }
                       }
@@ -6285,13 +6269,6 @@
                                   }
                               ]
                           }
-                      },
-                      {
-                        "url": "http://hl7.org/fhir/StructureDefinition/cqf-expression",
-                        "valueExpression": {
-                          "language": "text/cql",
-                          "expression": "RecurringPersistantRadicularPain"
-                        }
                       }
                   ],
                   "linkId": "4.4",
@@ -6365,10 +6342,15 @@
                   "repeats": true,
                   "answerOption": [
                       {
+                          "extension": [
+                              {
+                                  "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-optionPrefix",
+                                  "valueString": "Radicular pain: Back of head and upper neck"
+                              }
+                          ],
                           "valueCoding": {
                               "system": "http://snomed.info/sct",
-                              "code": "212198000",
-                              "display": "Radicular pain: Back of head and upper neck"
+                              "code": "180970001"
                           }
                       },
                       {
@@ -6377,29 +6359,51 @@
                           }
                       },
                       {
+                          "extension": [
+                              {
+                                  "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-optionPrefix",
+                                  "valueString": "Radicular pain: Localized to the base of the neck and over the shoulder."
+                              }
+                          ],
                           "valueCoding": {
-                              "display": "Radicular pain: Localized to the base of the neck and over the shoulder."
+                              "system": "http://snomed.info/sct",
+                              "code": "180972009"
                           }
                       },
                       {
+                          "extension": [
+                              {
+                                  "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-optionPrefix",
+                                  "valueString": "Radicular pain: Pain radiating from the neck to the lateral upper arm (deltoid)."
+                              }
+                          ],
                           "valueCoding": {
                               "system": "http://snomed.info/sct",
-                              "code": "279039007",
-                              "display": "Radicular pain: Pain radiating from the neck to the lateral upper arm (deltoid)."
+                              "code": "180973004"
                           }
                       },
                       {
+                          "extension": [
+                              {
+                                  "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-optionPrefix",
+                                  "valueString": "Radicular pain: Running from the neck, over the shoulder, lateral outer arm, to the thumb and index finger."
+                              }
+                          ],
                           "valueCoding": {
                               "system": "http://snomed.info/sct",
-                              "code": "212202003",
-                              "display": "Radicular pain: Running from the neck, over the shoulder, lateral outer arm, to the thumb and index finger."
+                              "code": "180974005"
                           }
                       },
                       {
+                          "extension": [
+                              {
+                                  "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-optionPrefix",
+                                  "valueString": "Radicular pain: Pain from the neck to the back of the shoulder back of the arm and into the middle finger."
+                              }
+                          ],
                           "valueCoding": {
                               "system": "http://snomed.info/sct",
-                              "code": "212203008",
-                              "display": "Radicular pain: Pain from the neck to the back of the shoulder back of the arm and into the middle finger."
+                              "code": "180975006"
                           }
                       }
                   ]
@@ -7003,16 +7007,12 @@
                       },
                       {
                           "valueCoding": {
-                              "system": "http://loinc.org",
-                              "code": "LA29126-2",
-                              "display": "Topical Medications"
+                              "display": "Topical anti-inflammatories or analgesics"
                           }
                       },
                       {
                           "valueCoding": {
-                              "system": "http://snomed.info/sct",
-                              "code": "116596006",
-                              "display": "Oral Glucocorticoids."
+                              "display": "Oral glucocorticoids"
                           }
                       }
                   ]

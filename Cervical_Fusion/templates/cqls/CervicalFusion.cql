@@ -4,6 +4,12 @@ using FHIR version '4.0.0'
 
 include FHIRHelpers version '4.0.0' called FHIRHelpers
 
+codesystem "ICD-10-CM": 'http://hl7.org/fhir/sid/icd-10-cm'
+codesystem "LOINC": 'http://loinc.org'
+codesystem "HCPCS": 'https://hcpcs.codes/'
+codesystem "SNOMED-CT": 'http://snomed.info/sct'
+codesystem "CPT": 'https://www.aapc.com/resources/medical-coding/cpt.aspx'
+
 valueset "ExpediteReasonConditions": 'ExpediteReasonConditions'
 valueset "CervicalFusionProcedures": 'CervicalFusionProcedures'
 valueset "SymptomaticCervicalNerveRootImpingementConditions": 'SymptomaticCervicalNerveRootImpingementConditions'
@@ -15,12 +21,6 @@ valueset "SymptomaticCervicalNerveRootImpingementObservations": 'SymptomaticCerv
 valueset "SymptomaticCervicalCanalStenosisObservations": 'SymptomaticCervicalCanalStenosisObservations'
 valueset "DecompressionOrStabilizationOfCervicalSpineObservations": 'DecompressionOrStabilizationOfCervicalSpineObservations'
 valueset "SensationOfPainObservations": 'SensationOfPainObservations'
-
-codesystem "ICD-10-CM": 'http://hl7.org/fhir/sid/icd-10-cm'
-codesystem "LOINC": 'http://loinc.org'
-codesystem "HCPCS": 'https://hcpcs.codes/'
-codesystem "SNOMED-CT": 'http://snomed.info/sct'
-codesystem "CPT": 'https://www.aapc.com/resources/medical-coding/cpt.aspx'
 
 parameter "ServiceRequest" ServiceRequest
 
@@ -119,10 +119,18 @@ define SymptomaticCervicalCanalStenosisConditionCode:
 define DecompressionOrStabilizationOfCervicalSpineConditionCode: 
 	"ToCode"(First(DecompressionOrStabilizationOfCervicalSpineConditionResource.code.coding))
 
-define ConservativeTherapyExceptionConditionCode: 
-	if ConservativeTherapyExceptionConditionsResource is not null then
-		First(ConservativeTherapyExceptionConditionsResource.code.coding)
-	else DisplayAnswer('No')
+define function ConservativeTherapyExceptionAnswer(diagnosis String, myelopathyLabel String, radiculopathyLabel String):
+    case
+        when StartsWith(diagnosis, 'M50.0') then DisplayAnswer(myelopathyLabel)
+        when StartsWith(diagnosis, 'M50.1') then DisplayAnswer(radiculopathyLabel)
+        else DisplayAnswer('No')
+    end
+
+define ConservativeTherapyExceptionConditionCode:
+    ConservativeTherapyExceptionAnswer(First(ConservativeTherapyExceptionConditionsResource.code.coding).code.value, 'Concomitant myelopathy or myeloradiculopathy', 'Isolated radiculopathy')
+
+define NerveRootImpingementExceptionAnswer:
+    ConservativeTherapyExceptionAnswer(First(ConservativeTherapyExceptionConditionsResource.code.coding).code.value, 'Myelopathy', 'Radiculopathy')
 
 define PresenceOfPain:
 	if RequestType.display.value = 'Expedited Initial' then DisplayAnswer('N/A')
@@ -172,26 +180,20 @@ define SensationOfPainResource:
 define SensationOfPain:
     "ToCode"(First(SensationOfPainResource.code.coding))
 
-define SensationOfPainBodySite: 
-    if First(SensationOfPainResource.bodySite.coding).code = '212198000'
-        then SnomedAnswer('212198000', 'Radicular pain: Back of head and upper neck')
-    // 212199003 and 212200005 are not valid SNOMED CT ids (check digit), so these answers are display-only
-    else if First(SensationOfPainResource.bodySite.coding).code = '212199003'
-        then DisplayAnswer('Radicular pain: (rare) Side and back of neck')
-    else if First(SensationOfPainResource.bodySite.coding).code = '212200005'
-        then DisplayAnswer('Radicular pain: Localized to the base of the neck and over the shoulder.')
-    else if First(SensationOfPainResource.bodySite.coding).code = '279039007'
-        then SnomedAnswer('279039007', 'Radicular pain: Pain radiating from the neck to the lateral upper arm (deltoid).')
-    else if First(SensationOfPainResource.bodySite.coding).code = '212202003'
-        then SnomedAnswer('212202003', 'Radicular pain: Running from the neck, over the shoulder, lateral outer arm, to the thumb and index finger.')
-    else if First(SensationOfPainResource.bodySite.coding).code = '212203008'
-        then SnomedAnswer('212203008', 'Radicular pain: Pain from the neck to the back of the shoulder back of the arm and into the middle finger.')
-    else null
-
-define RecurringPersistantRadicularPain:
-    if SensationOfPainBodySite is not null
-        then DisplayAnswer('Radicular pain that aligns with diagnostic imaging findings')
-    else DisplayAnswer('Radicular pain that DOES NOT align with diagnostic imaging findings')
+define SensationOfPainBodySite:
+    case
+        when exists(SensationOfPainResource.bodySite.coding C where C.system.value = 'http://snomed.info/sct' and C.code.value = '180970001')
+            then SnomedAnswer('180970001', null)
+        when exists(SensationOfPainResource.bodySite.coding C where C.system.value = 'http://snomed.info/sct' and C.code.value = '180972009')
+            then SnomedAnswer('180972009', null)
+        when exists(SensationOfPainResource.bodySite.coding C where C.system.value = 'http://snomed.info/sct' and C.code.value = '180973004')
+            then SnomedAnswer('180973004', null)
+        when exists(SensationOfPainResource.bodySite.coding C where C.system.value = 'http://snomed.info/sct' and C.code.value = '180974005')
+            then SnomedAnswer('180974005', null)
+        when exists(SensationOfPainResource.bodySite.coding C where C.system.value = 'http://snomed.info/sct' and C.code.value = '180975006')
+            then SnomedAnswer('180975006', null)
+        else null
+    end
 
 define SensationOfPainEncounterDate:
     if ToDate(start of "Normalize Interval"(GetEncounterFromDiagnosticReport(GetDiagnosticReportFromObservation("SensationOfPainResource")).period)) is not null then
