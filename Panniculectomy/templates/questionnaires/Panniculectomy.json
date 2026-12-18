@@ -14,6 +14,7 @@
     ],
     "url": "<FHIR-server>/Questionnaire/questionnaire-panniculectomy-Panniculectomy",
     "version": "1.0.0",
+    "subjectType": ["Patient"],
     "name": "Panniculectomy",
     "title": "Panniculectomy",
     "status": "active",
@@ -159,7 +160,7 @@
                             "valueCoding": {
                                 "system": "http://www.ama-assn.org/go/cpt",
                                 "code": "15830",
-                                "display": "15830 – Excision, excessive skin and subcutaneous tissue (includes lipectomy); abdomen, infraumbilical panniculectomy"
+                                "display": "Excision, excessive skin and subcutaneous tissue (includes lipectomy); abdomen, infraumbilical panniculectomy"
                             }
                         },
                         {
@@ -202,14 +203,14 @@
                             "valueCoding": {
                                 "system": "http://www.ama-assn.org/go/cpt",
                                 "code": "15847",
-                                "display": "15847 – Excision, excessive skin and subcutaneous tissue (includes lipectomy), abdomen (e.g., abdominoplasty) (includes umbilical transposition and fascial plication) (list separately in addition to code for primary procedure)"
+                                "display": "Excision, excessive skin and subcutaneous tissue (includes lipectomy), abdomen (eg, abdominoplasty) (includes umbilical transposition and fascial plication) (List separately in addition to code for primary procedure)"
                             }
                         },
                         {
                             "valueCoding": {
                                 "system": "http://www.ama-assn.org/go/cpt",
                                 "code": "15877",
-                                "display": "15877 – Suction assisted lipectomy; trunk"
+                                "display": "Suction assisted lipectomy; trunk"
                             }
                         }
                     ]
@@ -238,238 +239,238 @@
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L98.7",
-                        "display": "L98.7 – Excessive and redundant skin and subcutaneous tissue"
+                        "display": "Excessive and redundant skin and subcutaneous tissue"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "A31.1",
-                        "display": "A31.1 – Cutaneous mycobacterial infection"
+                        "display": "Cutaneous mycobacterial infection"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "A43.1",
-                        "display": "A43.1 – Cutaneous nocardiosis"
+                        "display": "Cutaneous nocardiosis"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "A46",
-                        "display": "A46 – Erysipelas"
+                        "display": "Erysipelas"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "A48.0",
-                        "display": "A48.0 – Gas gangrene"
+                        "display": "Gas gangrene"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "B35.6",
-                        "display": "B35.6 – Tinea cruris"
+                        "display": "Tinea cruris"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "B35.8",
-                        "display": "B35.8 – Other dermatophytoses"
+                        "display": "Other dermatophytoses"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "B37.2",
-                        "display": "B37.2 – Candidiasis of skin and nail"
+                        "display": "Candidiasis of skin and nail"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "E65",
-                        "display": "E65 – Localized adiposity"
+                        "display": "Localized adiposity"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L03.311",
-                        "display": "L03.311 – Cellulitis of abdominal wall"
+                        "display": "Cellulitis of abdominal wall"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L08.1",
-                        "display": "L08.1 – Erythrasma"
+                        "display": "Erythrasma"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L30.4",
-                        "display": "L30.4 – Erythema intertrigo"
+                        "display": "Erythema intertrigo"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L57.4",
-                        "display": "L57.4 – Cutis lax senilis"
+                        "display": "Cutis laxa senilis"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L87.9",
-                        "display": "L87.9 – Transepidermal elimination disorder, unspecified"
+                        "display": "Transepidermal elimination disorder, unspecified"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L90.9",
-                        "display": "L90.9 – Atrophic disorder of skin, unspecified"
+                        "display": "Atrophic disorder of skin, unspecified"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L91.9",
-                        "display": "L91.9 – Hypertrophic disorder of the skin, unspecified"
+                        "display": "Hypertrophic disorder of the skin, unspecified"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L98.431",
-                        "display": "L98.431 – Non-pressure chronic ulcer of abdomen limited to breakdown of skin"
+                        "display": "Non-pressure chronic ulcer of abdomen limited to breakdown of skin"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L98.432",
-                        "display": "L98.432 – Non-pressure chronic ulcer of abdomen with fat layer exposed"
+                        "display": "Non-pressure chronic ulcer of abdomen with fat layer exposed"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L98.433",
-                        "display": "L98.433 – Non-pressure chronic ulcer of abdomen with necrosis of muscle"
+                        "display": "Non-pressure chronic ulcer of abdomen with necrosis of muscle"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L98.434",
-                        "display": "L98.434 – Non-pressure chronic ulcer of abdomen with necrosis of bone"
+                        "display": "Non-pressure chronic ulcer of abdomen with necrosis of bone"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L98.435",
-                        "display": "L98.435 – Non-pressure chronic ulcer of abdomen with muscle involvement without evidence of necrosis"
+                        "display": "Non-pressure chronic ulcer of abdomen with muscle involvement without evidence of necrosis"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L98.436",
-                        "display": "L98.436 – Non-pressure chronic ulcer of abdomen with bone involvement without evidence of necrosis"
+                        "display": "Non-pressure chronic ulcer of abdomen with bone involvement without evidence of necrosis"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L98.438",
-                        "display": "L98.438 – Non-pressure chronic ulcer of abdomen with other specified severity"
+                        "display": "Non-pressure chronic ulcer of abdomen with other specified severity"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L98.439",
-                        "display": "L98.439 – Non-pressure chronic ulcer of abdomen with unspecified severity"
+                        "display": "Non-pressure chronic ulcer of abdomen with unspecified severity"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "M35.6",
-                        "display": "M35.6 – Relapsing panniculitis [Weber-Christian]"
+                        "display": "Relapsing panniculitis [Weber-Christian]"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "M79.3",
-                        "display": "M79.3 – Panniculitis, unspecified"
+                        "display": "Panniculitis, unspecified"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "K43.0",
-                        "display": "K43.0 – Incisional hernia with obstruction, without gangrene"
+                        "display": "Incisional hernia with obstruction, without gangrene"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "K43.1",
-                        "display": "K43.1 – Incisional hernia with gangrene"
+                        "display": "Incisional hernia with gangrene"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "K43.2",
-                        "display": "K43.2 – Incisional hernia without obstruction or gangrene"
+                        "display": "Incisional hernia without obstruction or gangrene"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "K43.3",
-                        "display": "K43.3 – Parastomal hernia with obstruction, without gangrene"
+                        "display": "Parastomal hernia with obstruction, without gangrene"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "K43.4",
-                        "display": "K43.4 – Parastomal hernia with gangrene"
+                        "display": "Parastomal hernia with gangrene"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "K43.5",
-                        "display": "K43.5 – Parastomal hernia without obstruction or gangrene"
+                        "display": "Parastomal hernia without obstruction or gangrene"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "K43.6",
-                        "display": "K43.6 – Other and unspecified ventral hernia with obstruction, without gangrene"
+                        "display": "Other and unspecified ventral hernia with obstruction, without gangrene"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "K43.7",
-                        "display": "K43.7 – Other and unspecified ventral hernia with gangrene"
+                        "display": "Other and unspecified ventral hernia with gangrene"
                     }
                 },
                 {
@@ -483,56 +484,56 @@
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "K43.9",
-                        "display": "K43.9 – Ventral hernia without obstruction or gangrene"
+                        "display": "Ventral hernia without obstruction or gangrene"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "K46.9",
-                        "display": "K46.9 – Unspecified abdominal hernia without obstruction or gangrene"
+                        "display": "Unspecified abdominal hernia without obstruction or gangrene"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L98.491",
-                        "display": "L98.491 – Non-pressure chronic ulcer of skin of other sites limited to breakdown of skin"
+                        "display": "Non-pressure chronic ulcer of skin of other sites limited to breakdown of skin"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L98.492",
-                        "display": "L98.492 – Non-pressure chronic ulcer of skin of other sites with fat layer exposed"
+                        "display": "Non-pressure chronic ulcer of skin of other sites with fat layer exposed"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L98.493",
-                        "display": "L98.493 – Non-pressure chronic ulcer of skin of other sites with necrosis of muscle"
+                        "display": "Non-pressure chronic ulcer of skin of other sites with necrosis of muscle"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L98.494",
-                        "display": "L98.494 – Non-pressure chronic ulcer of skin of other sites with necrosis of bone"
+                        "display": "Non-pressure chronic ulcer of skin of other sites with necrosis of bone"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "R26.2",
-                        "display": "R26.2 – Difficulty in walking, not elsewhere classified"
+                        "display": "Difficulty in walking, not elsewhere classified"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "Z74.09",
-                        "display": "Z74.09 – Other reduced mobility"
+                        "display": "Other reduced mobility"
                     }
                 },
                 {
@@ -593,28 +594,28 @@
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "E65",
-                        "display": "E65 – Localized adiposity"
+                        "display": "Localized adiposity"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "L30.4",
-                        "display": "L30.4 – Erythema intertrigo"
+                        "display": "Erythema intertrigo"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "R26.2",
-                        "display": "R26.2 – Difficulty in walking, not elsewhere classified"
+                        "display": "Difficulty in walking, not elsewhere classified"
                     }
                 },
                 {
                     "valueCoding": {
                         "system": "http://hl7.org/fhir/sid/icd-10-cm",
                         "code": "Z74.09",
-                        "display": "Z74.09 – Other reduced mobility"
+                        "display": "Other reduced mobility"
                     }
                 },
                 {
@@ -1241,7 +1242,7 @@
                                     "valueCoding": {
                                         "system": "http://snomed.info/sct",
                                         "code": "247444006",
-                                        "display": "Excoriation"
+                                        "display": "Excoriation of skin"
                                     }
                                 },
                                 {
