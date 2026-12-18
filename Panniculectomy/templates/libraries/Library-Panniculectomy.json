@@ -7,14 +7,17 @@
     "type": {
       "coding": [
         {
-          "code": "logic-library"
+          "system": "http://terminology.hl7.org/CodeSystem/library-type",
+          "code": "logic-library",
+          "display": "Logic Library"
         }
       ]
     },
     "relatedArtifact": [
       {
       "type": "depends-on",
-      "resource": "Library/FHIRHelpers"
+      "resource": "Library/FHIRHelpers",
+      "display": "FHIRHelpers"
       }
     ],
     "dataRequirement": [
@@ -93,10 +96,10 @@
         ]
       },
       {
-        "type": "BodySite",
+        "type": "Condition",
         "codeFilter": [
           {
-            "path": "code",
+            "path": "bodySite",
             "valueSet": "<FHIR-server>/ValueSet/tissue-breakdown-location-panniculectonomy"
           }
         ]
@@ -111,10 +114,10 @@
         ]
       },
       {
-        "type": "BodySite",
+        "type": "Observation",
         "codeFilter": [
           {
-            "path": "code",
+            "path": "bodySite",
             "valueSet": "<FHIR-server>/ValueSet/chronic-pain-location-panniculectonomy"
           }
         ]
