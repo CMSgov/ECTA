@@ -1235,7 +1235,7 @@
                                     "valueCoding": {
                                         "system": "http://snomed.info/sct",
                                         "code": "58759008",
-                                        "display": "Intertrigo / erythema"
+                                        "display": "Intertrigo"
                                     }
                                 },
                                 {
@@ -1254,22 +1254,22 @@
                                 {
                                     "valueCoding": {
                                         "system": "http://snomed.info/sct",
-                                        "code": "56208002",
-                                        "display": "Open ulceration"
+                                        "code": "46742003",
+                                        "display": "Skin ulcer"
                                     }
                                 },
                                 {
                                     "valueCoding": {
                                         "system": "http://snomed.info/sct",
                                         "code": "31928004",
-                                        "display": "Abscess / purulent drainage"
+                                        "display": "Abscess of skin and/or subcutaneous tissue"
                                     }
                                 },
                                 {
                                     "valueCoding": {
                                         "system": "http://snomed.info/sct",
                                         "code": "95347000",
-                                        "display": "Necrosis"
+                                        "display": "Skin necrosis"
                                     }
                                 },
                                 {
