@@ -21,7 +21,6 @@
     "include": [
       {
         "system": "http://snomed.info/sct",
-        "version": "2025-09",
         "concept": [
           {
             "code": "719232003",
@@ -35,7 +34,6 @@
       },
       {
         "system": "http://snomed.info/sct",
-        "version": "2024-09",
         "concept": [
           {
             "code": "284977008",

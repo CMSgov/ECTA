@@ -7,14 +7,17 @@
     "type": {
       "coding": [
         {
-          "code": "logic-library"
+          "code": "logic-library",
+          "system": "http://terminology.hl7.org/CodeSystem/library-type",
+          "display": "Logic Library"
         }
       ]
     },
     "relatedArtifact": [
       {
       "type": "depends-on",
-      "resource": "Library/FHIRHelpers"
+      "resource": "Library/FHIRHelpers",
+      "display": "FHIRHelpers"
       }
     ],
     "dataRequirement": [
