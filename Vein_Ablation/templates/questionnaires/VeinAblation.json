@@ -14,6 +14,7 @@
   },
   "url": "<FHIR-server>/Questionnaire/questionnaire-veinablation-veinablation",
   "version": "1.0.0",
+  "subjectType": ["Patient"],
   "name": "VeinAblation",
   "title": "Vein Ablation",
   "status": "draft",
@@ -303,7 +304,7 @@
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "I83.024",
-                "display": "Retrieving data. Wait a few seconds and try to cut or copy again"
+                "display": "Varicose veins of left lower extremity with ulcer of heel and midfoot"
               }
             },
             {
@@ -457,7 +458,7 @@
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "I87.311",
-                "display": "Chronic venous hypertension (idiopathic) with ulcer of right lower extremity​"
+                "display": "Chronic venous hypertension (idiopathic) with ulcer of right lower extremity"
               }
             },
             {
@@ -978,7 +979,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "1237117000",
-                "display": "Stasis ulcer of lower leg (secondary to venous stasis)"
+                "display": "Stasis ulcer of lower leg"
               }
             },
             {
