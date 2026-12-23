@@ -9,6 +9,13 @@
     {
       "url": "http://hl7.org/fhir/StructureDefinition/cqf-library",
       "valueCanonical": "<FHIR-server>/Library/library-botulinumtoxin-BotulinumToxin"
+    },
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+      "valueCoding": {
+        "system": "http://hl7.org/fhir/version-algorithm",
+        "code": "semver"
+      }
     }
   ],
   "url": "<FHIR-server>/Questionnaire/questionnaire-botulinumtoxin-BotulinumToxin",
@@ -320,182 +327,182 @@
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "G24.1",
-                "display": "G24.1 Genetic torsion dystonia"
+                "display": "Genetic torsion dystonia"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "G24.2",
-                "display": "G24.2 Idiopathic nonfamilial dystonia"
+                "display": "Idiopathic nonfamilial dystonia"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "G24.3",
-                "display": "G24.3 Spasmodic torticollis"
+                "display": "Spasmodic torticollis"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "G24.4",
-                "display": "G24.4 Idiopathic orofacial dystonia​"
+                "display": "Idiopathic orofacial dystonia"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "G24.5",
-                "display": "G24.5 Blepharospasm​"
+                "display": "Blepharospasm"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "G24.8",
-                "display": "G24.8 Other Dystonia"
+                "display": "Other dystonia"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "G51.2",
-                "display": "G51.2 Melkersson's syndrome"
+                "display": "Melkersson's syndrome"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "G51.31",
-                "display": "G51.31 Clonic hemifacial spasm, right​"
+                "display": "Clonic hemifacial spasm, right"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "G51.32",
-                "display": "G51.32 Clonic hemifacial spasm, left ​"
+                "display": "Clonic hemifacial spasm, left"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "G51.4",
-                "display": "G51.4 Facial myokymia"
+                "display": "Facial myokymia"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "H02.041",
-                "display": "H02.041 Spastic entropion of right upper eyelid"
+                "display": "Spastic entropion of right upper eyelid"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "H02.042",
-                "display": "H02.042 Spastic entropion of right lower eyelid"
+                "display": "Spastic entropion of right lower eyelid"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "H02.044",
-                "display": "H02.044 Spastic entropion of left upper eyelid"
+                "display": "Spastic entropion of left upper eyelid"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "H02.045",
-                "display": "H02.045 Spastic entropion of left lower eyelid"
+                "display": "Spastic entropion of left lower eyelid"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "H02.141",
-                "display": "H02.141 Spastic ectropion of right upper eyelid"
+                "display": "Spastic ectropion of right upper eyelid"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "H02.142",
-                "display": "H02.142 Spastic ectropion of right lower eyelid"
+                "display": "Spastic ectropion of right lower eyelid"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "H02.144",
-                "display": "H02.144 Spastic ectropion of left upper eyelid"
+                "display": "Spastic ectropion of left upper eyelid"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "H02.145",
-                "display": "H02.145 Spastic ectropion of left lower eyelid"
+                "display": "Spastic ectropion of left lower eyelid"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "G81.11",
-                "display": "G81.11 Spastic hemiplegia affecting right dominant side"
+                "display": "Spastic hemiplegia affecting right dominant side"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "G81.12",
-                "display": "G81.12 Spastic hemiplegia affecting left dominant side"
+                "display": "Spastic hemiplegia affecting left dominant side"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "G81.13",
-                "display": "G81.13 Spastic hemiplegia affecting right nondominant side"
+                "display": "Spastic hemiplegia affecting right nondominant side"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "G81.14",
-                "display": "G81.14 Spastic hemiplegia affecting left nondominant side"
+                "display": "Spastic hemiplegia affecting left nondominant side"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "H02.431",
-                "display": "H02.431 Paralytic ptosis of right eyelid"
+                "display": "Paralytic ptosis of right eyelid"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "H02.432",
-                "display": "H02.432 Paralytic ptosis of left eyelid"
+                "display": "Paralytic ptosis of left eyelid"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "H02.59",
-                "display": "H02.59 Other disorders affecting eyelid function"
+                "display": "Other disorders affecting eyelid function"
               }
             },
             {
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "R25.8",
-                "display": "R25.8 Other abnormal involuntary movements"
+                "display": "Other abnormal involuntary movements"
               }
             },
             {
@@ -800,7 +807,7 @@
             },
             {
               "valueCoding": {
-                "system": "http://hl7.org/fhir/sid/icd-10-cmhttp://hl7.org/fhir/sid/icd-10-cm",
+                "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "G43.911",
                 "display": "Migraine, unspecified, intractable, with status migrainosus"
               }
@@ -844,7 +851,7 @@
               "valueCoding": {
                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                 "code": "G51.33",
-                "display": "Clonic hemifacial spasm, bilateral​"
+                "display": "Clonic hemifacial spasm, bilateral"
               }
             },
             {
@@ -965,7 +972,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "372679000",
-                "display": "Anticholinergics  (Muscarinic receptor antagonist (372679000)"
+                "display": "Muscarinic receptor antagonist"
               }
             },
             {
@@ -1133,7 +1140,7 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "91251008",
-                "display": "Physical Therapy"
+                "display": "Physical therapy procedure"
               }
             },
             {
@@ -1419,42 +1426,42 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "373253007",
-                "display": "Tricyclic Antidepressants​"
+                "display": "Tricyclic antidepressant"
               }
             },
             {
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "372490001",
-                "display": "Venlafaxine​"
+                "display": "Venlafaxine"
               }
             },
             {
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "372652004",
-                "display": "Nortriptyline​"
+                "display": "Nortriptyline"
               }
             },
             {
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "407032004",
-                "display": "Duloxetine​"
+                "display": "Duloxetine"
               }
             },
             {
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "373254001",
-                "display": "Beta Blocker​"
+                "display": "Beta adrenergic receptor antagonist"
               }
             },
             {
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "372772003",
-                "display": "Propranolol​"
+                "display": "Propranolol"
               }
             },
             {
@@ -1468,42 +1475,42 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "372826007",
-                "display": "Metoprolol​"
+                "display": "Metoprolol"
               }
             },
             {
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "387506000",
-                "display": "Atenolol​"
+                "display": "Atenolol"
               }
             },
             {
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "387482003",
-                "display": "Nadolol​"
+                "display": "Nadolol"
               }
             },
             {
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "395808005",
-                "display": "Nebivolo​l"
+                "display": "Nebivolol"
               }
             },
             {
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "373304005",
-                "display": "Calcium Channel Blocker​"
+                "display": "Calcium channel blocker"
               }
             },
             {
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "47898004",
-                "display": "Verapamil​"
+                "display": "Verapamil"
               }
             },
             {
@@ -1517,28 +1524,28 @@
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "387481005",
-                "display": "Valproate sodium​"
+                "display": "Valproate sodium"
               }
             },
             {
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "5641004",
-                "display": "Divalproex sodium​"
+                "display": "Divalproex sodium"
               }
             },
             {
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "108400009",
-                "display": "Topiramate​"
+                "display": "Topiramate"
               }
             },
             {
               "valueCoding": {
                 "system": "http://snomed.info/sct",
                 "code": "386845007",
-                "display": "Gabapentin​"
+                "display": "Gabapentin"
               }
             },
             {

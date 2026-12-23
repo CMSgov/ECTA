@@ -1,4 +1,13 @@
 {
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+      "valueCoding": {
+        "system": "http://hl7.org/fhir/version-algorithm",
+        "code": "semver"
+      }
+    }
+  ],
   "resourceType": "Library",
   "version": "1.0.0",
   "title": "BotulinumToxin",
@@ -7,14 +16,17 @@
   "type": {
     "coding": [
       {
-        "code": "logic-library"
+        "code": "logic-library",
+        "system": "http://terminology.hl7.org/CodeSystem/library-type",
+        "display": "Logic Library"
       }
     ]
   },
   "relatedArtifact": [
     {
       "type": "depends-on",
-      "resource": "Library/FHIRHelpers"
+      "resource": "Library/FHIRHelpers",
+      "display": "FHIRHelpers"
     }
   ],
   "dataRequirement": [
