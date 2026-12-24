@@ -5,6 +5,13 @@
         {
             "url": "http://hl7.org/fhir/StructureDefinition/cqf-library",
             "valueCanonical": "<FHIR-server>/Library/library-eyelidsurgery-EyelidSurgery"
+        },
+        {
+            "url": "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+            "valueCoding": {
+                "system": "http://hl7.org/fhir/version-algorithm",
+                "code": "semver"
+            }
         }
     ],
     "meta": {
@@ -20,6 +27,7 @@
     ],
     "url": "<FHIR-server>/Questionnaire/questionnaire-eyelidsurgery-eyelidsurgery",
     "version": "1.0.0",
+    "subjectType": ["Patient"],
     "name": "Blepharoplasty",
     "title": "Blepharoplasty",
     "date": "2025-09-10",
@@ -715,15 +723,15 @@
                         {
                             "valueCoding": {
                                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                                "code": "G51.10",
-                                "display": "Bells Palsy"
+                                "code": "G51.0",
+                                "display": "Bell's palsy"
                             }
                         },
                         {
                             "valueCoding": {
                                 "system": "http://hl7.org/fhir/sid/icd-10-cm",
                                 "code": "G51.2",
-                                "display": "Melkerssons’s syndrome"
+                                "display": "Melkersson's syndrome"
                             }
                         },
                         {

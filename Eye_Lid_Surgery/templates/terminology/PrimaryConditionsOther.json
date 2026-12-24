@@ -20,8 +20,8 @@
         "version": "2021-10",
         "concept": [
           { "code": "G24.5", "display": "Blepharospasm" },
-          { "code": "G51.10", "display": "Bells Palsy" },
-          { "code": "G51.2", "display": "Melkerssons’s syndrome" },
+          { "code": "G51.0", "display": "Bell's palsy" },
+          { "code": "G51.2", "display": "Melkersson's syndrome" },
           { "code": "G51.31", "display": "Clonic hemifacial spasm, right" },
           { "code": "G51.32", "display": "Clonic hemifacial spasm, left" },
           { "code": "G51.33", "display": "Clonic hemifacial spasm, bilateral" },

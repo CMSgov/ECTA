@@ -17,7 +17,6 @@
     "include": [
       {
         "system": "http://snomed.info/sct",
-        "version": "2021-03",
         "concept": [
           {
             "code": "34936007",
